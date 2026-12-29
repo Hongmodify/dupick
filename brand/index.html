@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>듀픽 제품 등록 안내</title>
+<meta name="description" content="화장품 성분 비교 앱 듀픽에 브랜드가 제품 정보를 보내는 방법과 엑셀 양식">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12161f);--ink:light-dark(#1b1e26,#eef2fa);--mute:light-dark(#5b606b,#aeb3be);--acc:light-dark(#4256c2,#8fb6ff);--line:light-dark(#dfe5ef,#2f3747);--field:light-dark(#e4e8fb,#232a45);--card:light-dark(#fff,#12161f);--mark:light-dark(#ffe9a8,#5a4a14);--btn:light-dark(#1b1e26,#eef2fa);--btnt:light-dark(#fff,#1d2330)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+.band{padding-inline:max(16px,calc((100vw - 1080px)/2))}
+.top{background:var(--field);padding-block:40px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.top img{width:clamp(150px,26vw,270px);border-radius:24%;display:block}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;margin:0 0 14px;font-weight:700}
+.top p{margin:0;max-width:34em}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+a{color:var(--acc);text-underline-offset:3px}
+.b,button{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:28px;border:0;background:var(--btn);color:var(--btnt);font-family:inherit;font-size:16px;font-weight:600;line-height:1.4;text-decoration:none;cursor:pointer}
+.b.q,button.q{background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
+main h2{font-size:clamp(24px,3.2vw,30px);line-height:1.3;margin:0 0 20px;font-weight:700}
+main .band{padding-block:48px;border-bottom:1px solid var(--line)}main p{max-width:44em;margin:0 0 12px}
+ol,ul{margin:0;padding-inline-start:1.3em}li{margin-block:6px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.steps li{margin:0}.steps b{display:block;font-size:19px;margin-bottom:6px}
+.shot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:clamp(230px,30vw,330px)}
+.shot figure{margin:0;text-align:center;font-size:14px;font-weight:600}.shot svg{display:block;width:100%;margin-bottom:8px}
+dl{margin:0;border-top:1px solid var(--line)}dl div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:4px 24px;padding:12px 0;border-bottom:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
+.mail{background:var(--field);border-radius:18px;padding:20px;margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between}.mail p{margin:0}
+#said{flex-basis:100%;font-size:14px}#said:empty{display:none}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}h3{font-size:19px;line-height:1.4;margin:0 0 10px}
+footer{background:var(--field);padding-block:28px}footer p{margin:0}main .band:last-child{border:0}
+@media(max-width:760px){.top,.two,.steps{grid-template-columns:minmax(0,1fr)}.steps{gap:20px}.shot{width:min(100%,280px)}main .band{padding-block:36px}dl div{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="band top"><div><h1>듀픽 제품 등록 안내</h1><p>듀픽(Dupick)은 화장품의 전성분을 비교해 비슷한 제품을 보여 주는 앱입니다. 브랜드가 직접 보내 주신 제품 정보를 확인한 뒤 앱에 등록합니다.</p><nav><a class="b" href="dupick-product-form.xlsx" download>엑셀 양식 내려받기</a><a class="b q" href="#how">보내는 방법 보기</a></nav></div>
+<div class="shot"><figure><svg viewBox="0 0 120 150" role="img" aria-label="제품 앞면 그림"><rect width="120" height="150" rx="14" fill="var(--card)"/><rect x="42" y="22" width="36" height="22" rx="4" fill="var(--btn)"/><rect x="32" y="48" width="56" height="82" rx="10" fill="var(--acc)"/><path d="M44 74h32M48 84h24M52 116h16" stroke="var(--card)" stroke-width="4" stroke-linecap="round"/></svg>앞면 사진</figure>
+<figure><svg viewBox="0 0 120 150" role="img" aria-label="포장의 전성분 표시 그림"><rect width="120" height="150" rx="14" fill="var(--card)"/><rect x="24" y="22" width="72" height="108" rx="6" fill="none" stroke="var(--btn)" stroke-width="3"/><path d="M36 40h26" stroke="var(--acc)" stroke-width="6" stroke-linecap="round"/><path d="M36 58h48M36 70h48M36 82h42M36 94h48M36 106h30" stroke="var(--btn)" stroke-width="3" stroke-linecap="round"/></svg>전성분 사진</figure></div></header>
+<main>
+<div class="band" id="how"><h2>보내는 방법</h2><ol class="steps"><li><b>양식 적기</b>엑셀 양식에 제품을 한 줄에 하나씩 적습니다. 한 번에 30개까지 적을 수 있습니다.</li><li><b>사진과 서류 준비하기</b>제품마다 이름과 용량이 보이는 앞면 사진, 포장의 전성분이 읽히는 사진을 준비합니다. 회사의 사업자등록증도 1부 준비합니다.</li><li><b>메일로 보내기</b>양식, 사진, 사업자등록증을 함께 보냅니다. 메일 제목은 "[제품 등록] 브랜드 이름"으로 적습니다.</li></ol>
+<div class="mail"><p>받는 곳<br><b id="to">dupick.team@gmail.com</b></p><button id="copy" type="button">이메일 주소 복사</button><p id="said" role="status"></p></div></div>
+<div class="band"><h2>양식에 적는 정보</h2><p>지금 국내에서 판매하고, 용량이 ml나 g으로 적힌 제품만 등록할 수 있습니다.</p><dl><div><dt>브랜드</dt><dd>포장에 적힌 한글 이름</dd></div><div><dt>제품 이름</dt><dd>포장에 적힌 이름</dd></div><div><dt>종류</dt><dd>크림, 세럼, 토너·에센스, 선크림, 클렌저, 시트 팩, 바르는 팩</dd></div><div><dt>용량</dt><dd>ml나 g. 시트 팩은 1장의 용량과 한 묶음의 장수</dd></div><div><dt>정가</dt><dd>할인 전 낱개 가격. 시트 팩은 한 묶음의 가격</dd></div><div><dt>전성분</dt><dd>포장에 적힌 순서대로 끝까지</dd></div><div><dt>판매 페이지 주소</dt><dd>올리브영이나 공식몰의 제품 페이지</dd></div><div><dt>정보 기준일</dt><dd>적어 주신 정보가 맞는지 확인한 날</dd></div></dl></div>
+<div class="band two"><div><h3>보내 주신 뒤</h3><ul><li>적어 주신 전성분과 포장 사진이 같은지 확인하고, 등록 여부를 메일로 알려 드립니다.</li><li>확인이 안 되는 제품은 등록하지 않을 수 있습니다.</li><li>등록했다고 해서 비슷한 제품 목록에서 먼저 나오지는 않습니다. 순서는 성분이 닮은 정도로 정합니다.</li></ul></div>
+<div><h3>자료를 쓰는 범위</h3><ul><li>브랜드, 제품 이름, 종류, 전성분, 용량, 장수, 정가, 판매 페이지 주소는 앱에 보여 줍니다.</li><li>사진은 확인하는 데만 씁니다. 앞면 사진은 양식에서 따로 동의하신 경우에만 앱에 보여 줄 수 있습니다.</li><li>정보가 바뀌었거나 자료를 내리고 싶으시면 위 이메일로 알려 주세요.</li></ul></div></div>
+<div class="band two"><div><h3>사업자등록증</h3><p>브랜드에서 보내신 자료가 맞는지 확인하는 데만 쓰고, 등록 여부를 알려 드린 뒤 10일 안에 지웁니다. 앱에는 보여 주지 않습니다.</p><p>대표자의 생년월일과 집 주소는 가리고 보내 주세요. 상호, 등록번호, 대표자 이름은 보여야 합니다. 상호와 브랜드가 다르면 두 곳의 관계를 양식에 적어 주세요.</p></div><div><h3>담당자 정보</h3><p>담당자 이름, 회사 이름, 회사 이메일을 받아 자료를 확인하고 답장하는 데만 씁니다. 등록한 제품은 앱에서 내린 뒤 3개월, 등록하지 않은 요청은 답을 드린 뒤 3개월이 지나면 지웁니다. 보내지 않으셔도 되지만, 그러면 제품을 등록할 수 없습니다.</p><p><a href="../">듀픽 개인정보처리방침 보기</a></p></div></div>
+</main><footer class="band"><p>듀픽 · 운영자 뜩이 · dupick.team@gmail.com</p></footer>
+<script>{const s=document.getElementById('said'),t=document.getElementById('to');document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(t.textContent);s.textContent='복사했습니다.'}catch{getSelection().selectAllChildren(t);s.textContent='복사하지 못했습니다. 선택된 주소를 직접 복사해 주세요.'}})}</script>
+</body></html>
